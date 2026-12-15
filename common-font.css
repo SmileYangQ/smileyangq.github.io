@@ -1,0 +1,26 @@
+/* 1. 芫荽體 (Iansui) */
+@font-face {
+  font-family: 'Iansui';
+  src: url('./fonts/Iansui.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 2. 粉圓體 (jf-openhuninn-2.1) */
+@font-face {
+  font-family: 'jf-openhuninn-2.1';
+  src: url('./fonts/jf-openhuninn-2.1.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3. 清松手寫體 (JasonHandwriting5p) */
+@font-face {
+  font-family: 'JasonHandwriting5p';
+  src: url('./fonts/JasonHandwriting5p-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
